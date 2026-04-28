@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.25rem 0;
+  gap: 5px;
+}
+
+/* title */
+.title-box {
+  width: 75%;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.title-box h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+/* navbar */
+.navbar {
+  width: 85%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-radius 0.2s, width 0.2s;
+}
+
+.navbar.stuck {
+  border-radius: 0 0 12px 12px;  /* flat top, rounded bottom */
+  border-top: none;
+}
+
+.nav-link {
+  flex: 1;
+  text-align: center;
+  padding: 0.85rem 0;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #555;
+  border-right: 1px solid #e0e0e0;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-link:last-child {
+  border-right: none;
+}
+
+.nav-link:hover {
+  background: #f0f0f0;
+  color: #000;
+}
+
+.nav-link.active {
+  background: #333;
+  color: #fff;
+}
+
+/* challenge section */
+.challenge-section {
+  width: 65%;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.challenge-header-box {
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+}
+
+.challenge-header-box h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.challenge-subheader {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 4px;
+}
+
+/* update challenge-cards to center fixed width cards */
+.challenge-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 160px);
+  grid-template-rows: repeat(2, auto);
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* base card - DO NOT EDIT */
+.pokemon-card {
+  width: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  text-align: left;
+}
+
+.pokemon-card-image {
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.pokemon-card-image img {
+  width: 100px;
+  height: 100px;
+}
+
+.pokemon-card-info {
+  padding: 0.75rem;
+}
+
+.pokemon-card-id {
+  font-size: 0.75rem;
+  color: #999;
+  margin: 0 0 2px;
+}
+
+.pokemon-card-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin: 0 0 0.5rem;
+}
+
+.pokemon-card-types {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.type-badge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: capitalize;
+  color: white;
+}
+
+.type-normal    { background: #A8A77A; }
+.type-fire      { background: #EE8130; }
+.type-water     { background: #6390F0; }
+.type-electric  { background: #F7D02C; color: #333; }
+.type-grass     { background: #7AC74C; }
+.type-ice       { background: #96D9D6; color: #333; }
+.type-fighting  { background: #C22E28; }
+.type-poison    { background: #A33EA1; }
+.type-ground    { background: #E2BF65; color: #333; }
+.type-flying    { background: #A98FF3; }
+.type-psychic   { background: #F95587; }
+.type-bug       { background: #A6B91A; }
+.type-rock      { background: #B6A136; }
+.type-ghost     { background: #735797; }
+.type-dragon    { background: #6F35FC; }
+.type-dark      { background: #705746; }
+.type-steel     { background: #B7B7CE; color: #333; }
+.type-fairy     { background: #D685AD; }
